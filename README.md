@@ -5,6 +5,8 @@ free Figma community design
 [_"Minimal Landing Page Design"_](https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design)
 by [Muntasir Billah](https://www.figma.com/@itsmuntasirb).
 
+**Live demo:** https://nextcent-smyrnov.netlify.app
+
 ## Features
 
 - **Responsive layout** from 320px up to 1440px, based on the 1440px desktop design
